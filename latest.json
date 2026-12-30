@@ -1,0 +1,11 @@
+{
+  "version": "0.4.2",
+  "notes": "Faster transfers on long links (USA to Australia, around 214 ms ping). Updates now come from GitHub Releases.",
+  "pub_date": "2026-12-30T02:15:22Z",
+  "platforms": {
+    "windows-x86_64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSNGxOVndyTlJ0VVVTYlZ3MzNLSVlGdTF5c3E2eTg1a29wZ3g0aitiYlZ0UXJkM0xYTWFPTFR3UjZRT0NCUW5aTkEwTnAwOW1FOFB2TkUxdzdSWStiU0lieEdQY3JWWXdzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NTk2OTIyCWZpbGU6cnRpcy1kaXJlY3R0cmFuc2Zlcl8wLjQuMl94NjQtc2V0dXAuZXhlCXZlcnNpb246MC40LjIKSDE3YXBsclJIcVRrSjdsalhPekZJcmpwZTRkMkdyRmVTSEU5NFp2M0g1aUZyVFRoUlYxSHh1ZmJuRFgyNTNXMUNmV3hwYlM2ZDZyNmp5OXQ5TWhNQ1E9PQo=",
+      "url": "https://github.com/wrays27-coder/rtis-directtransfer-updates/releases/latest/download/rtis-directtransfer_0.4.2_x64-setup.exe"
+    }
+  }
+}
